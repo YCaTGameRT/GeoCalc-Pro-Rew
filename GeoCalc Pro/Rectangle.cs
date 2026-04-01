@@ -15,7 +15,7 @@ namespace GeoCalc_Pro
             return (Width + Height) * 2;
         }
         public override string GetInfo() {
-            return "прямоугольник с шириной: " + Width + "; высотой: " + Height + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "прямоугольник " + Name + ", цветом " + Color + " с шириной: " + Width + "; высотой: " + Height + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
         }
     }
 }

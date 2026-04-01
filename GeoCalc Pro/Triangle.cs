@@ -14,7 +14,7 @@ namespace GeoCalc_Pro {
             return (A + B + C) / 2;
         }
         public override string GetInfo() {
-            return "треугольник с соторнами A: " + A + "; B: " + B + "; C: " + C + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "треугольник " + Name + ", цветом " + Color + " с соторнами A: " + A + "; B: " + B + "; C: " + C + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
         }
     }
 }

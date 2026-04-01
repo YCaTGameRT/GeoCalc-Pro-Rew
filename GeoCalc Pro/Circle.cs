@@ -15,7 +15,7 @@ namespace GeoCalc_Pro
             return 2 * Radius * 3.14;
         }
         public override string GetInfo() {
-            return "круг с радиусом: " + Radius + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "круг " + Name + ", цветом " + Color + " с радиусом: " + Radius + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
         }
     }
 }

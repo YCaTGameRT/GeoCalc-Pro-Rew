@@ -36,7 +36,7 @@ namespace GeoCalc_Pro {
             return sum;
         }
         public static bool operator ==(Figure f1, Figure f2) {
-            if (f1.GetArea() == f2.GetArea()) {
+            if (f1?.GetArea() == f2?.GetArea()) {
                 return true;
             }
             else {
@@ -44,7 +44,7 @@ namespace GeoCalc_Pro {
             }
         }
         public static bool operator !=(Figure f1, Figure f2) {
-            if (f1.GetArea() == f2.GetArea()) {
+            if (f1?.GetArea() == f2?.GetArea()) {
                 return false;
             }
             else {
