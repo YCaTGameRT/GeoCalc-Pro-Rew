@@ -6,15 +6,34 @@ using System.Threading.Tasks;
 
 namespace GeoCalc_Pro {
     class Triangle : Figure {
-        public double A, B, C;
+        double _A, _B, _C;
         public override double GetArea() {
-            return Math.Sqrt(((A + B + C) / 2) * (((A + B + C) / 2) - A) * (((A + B + C) / 2) - B) * (((A + B + C) / 2) - C));
+            return Math.Sqrt(((_A + _B + _C) / 2) * (((_A + _B + _C) / 2) - _A) * (((_A + _B + _C) / 2) - _B) * (((_A + _B + _C) / 2) - _C));
         }
         public override double GetPerimeter() {
-            return (A + B + C) / 2;
+            return (_A + _B + _C) / 2;
         }
         public override string GetInfo() {
-            return "треугольник " + Name + ", цветом " + Color + " с соторнами A: " + A + "; B: " + B + "; C: " + C + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "треугольник " + _Name + ", цветом " + _Color + " с соторнами A: " + _A + "; B: " + _B + "; C: " + _C + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+        }
+
+        public double getA() {
+            return _A;
+        }
+        public double getB() {
+            return _B;
+        }
+        public double getC() {
+            return _C;
+        }
+        public void setA(double A) {
+            _A = A;
+        }
+        public void setB(double B) {
+            _B = B;
+        }
+        public void setC(double C) {
+            _C = C;
         }
     }
 }

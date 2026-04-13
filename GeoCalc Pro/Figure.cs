@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace GeoCalc_Pro {
     abstract class Figure : ICostable {
-        public string Color, Name;
+        protected string _Color, _Name;
         public abstract double GetArea();
         public abstract double GetPerimeter();
         public virtual string GetInfo() {
@@ -50,6 +50,19 @@ namespace GeoCalc_Pro {
             else {
                 return true;
             }
+        }
+
+        public string getColor() {
+            return _Color;
+        }
+        public string getName() {
+            return _Name;
+        }
+        public void setColor(string Color) {
+            _Color = Color;
+        }
+        public void setName(string Name) {
+            _Name = Name;
         }
     }
 }

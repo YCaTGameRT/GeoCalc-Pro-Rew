@@ -16,17 +16,6 @@ namespace GeoCalc_Pro {
             return _have;
         }
         public void AddFigure(Figure f) {
-            /*
-            for (int i = 0; i < 10; i++) {
-                if (_figures[i] == null) {
-                    _figures[i] = f;
-                    break;
-                }
-                else if (_figures[i] == null && i == 9) {
-                    Console.Write("Ошибка! Массив полон\n");
-                }
-            }
-            */
             if (_figures.Length <= _have) {
                 Console.Write("Ошибка! Массив полон\n");
             }

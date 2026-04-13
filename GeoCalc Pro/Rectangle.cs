@@ -7,15 +7,28 @@ using System.Threading.Tasks;
 namespace GeoCalc_Pro
 {
     class Rectangle : Figure {
-        public double Width, Height;
+        double _Width, _Height;
         public override double GetArea() {
-            return Width * Height;
+            return _Width * _Height;
         }
         public override double GetPerimeter() {
-            return (Width + Height) * 2;
+            return (_Width + _Height) * 2;
         }
         public override string GetInfo() {
-            return "прямоугольник " + Name + ", цветом " + Color + " с шириной: " + Width + "; высотой: " + Height + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "прямоугольник " + _Name + ", цветом " + _Color + " с шириной: " + _Width + "; высотой: " + _Height + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+        }
+
+        public double getWidth() {
+            return _Width;
+        }
+        public double getHeight() {
+            return _Height;
+        }
+        public void setWidth(double Width) {
+            _Width = Width;
+        }
+        public void setHeight(double Height) {
+            _Height = Height;
         }
     }
 }

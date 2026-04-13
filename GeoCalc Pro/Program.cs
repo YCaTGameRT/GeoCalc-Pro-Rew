@@ -26,9 +26,9 @@ namespace GeoCalc_Pro {
                         color = Console.ReadLine();
                         Console.Write("Введите имя\n>>: ");
                         name = Console.ReadLine();
-                        tmp.Radius = radius;
-                        tmp.Color = color;
-                        tmp.Name = name;
+                        tmp.setRadius(radius);
+                        tmp.setColor(color);
+                        tmp.setName(name);
                         fs.AddFigure(tmp);
                         Console.Write("Фигура успешно добавленна\n\n");
                     }
@@ -44,10 +44,10 @@ namespace GeoCalc_Pro {
                         color = Console.ReadLine();
                         Console.Write("Введите имя\n>>: ");
                         name = Console.ReadLine();
-                        tmp.Width = width;
-                        tmp.Height = height;
-                        tmp.Color = color;
-                        tmp.Name = name;
+                        tmp.setWidth(width);
+                        tmp.setHeight(height);
+                        tmp.setColor(color);
+                        tmp.setName(name);
                         fs.AddFigure(tmp);
                         Console.Write("Фигура успешно добавленна\n\n");
                     }
@@ -65,11 +65,11 @@ namespace GeoCalc_Pro {
                         color = Console.ReadLine();
                         Console.Write("Введите имя\n>>: ");
                         name = Console.ReadLine();
-                        tmp.A = a;
-                        tmp.B = b;
-                        tmp.C = c;
-                        tmp.Color = color;
-                        tmp.Name = name;
+                        tmp.setA(a);
+                        tmp.setB(b);
+                        tmp.setC(c);
+                        tmp.setColor(color);
+                        tmp.setName(name);
                         fs.AddFigure(tmp);
                         Console.Write("Фигура успешно добавленна\n\n");
                     }

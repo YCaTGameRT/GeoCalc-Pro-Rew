@@ -7,15 +7,22 @@ using System.Threading.Tasks;
 namespace GeoCalc_Pro
 {
     class Circle : Figure {
-        public double Radius;
+        double _Radius;
         public override double GetArea() {
-            return Radius * 3.14;
+            return _Radius * 3.14;
         }
         public override double GetPerimeter() {
-            return 2 * Radius * 3.14;
+            return 2 * _Radius * 3.14;
         }
         public override string GetInfo() {
-            return "круг " + Name + ", цветом " + Color + " с радиусом: " + Radius + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+            return "круг " + _Name + ", цветом " + _Color + " с радиусом: " + _Radius + "; площадью: " + GetArea() + "; периметром: " + GetPerimeter() + "\n";
+        }
+
+        public double getRadius() {
+            return _Radius;
+        }
+        public void setRadius(double Radius) {
+            _Radius = Radius;
         }
     }
 }
